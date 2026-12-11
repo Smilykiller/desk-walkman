@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_label" translatable="false">Walkman Hardware Keys (Assistant &amp; Pocket-Lock)</string>
+    <string name="accessibility_service_description" translatable="false">Maps the Nokia Assistant button and screen-off Volume double-presses to Walkman playback controls. No screen content is read or transmitted.</string>
+    <string name="notification_channel_name" translatable="false">Walkman Playback</string>
+    <string name="notification_resume_title" translatable="false">Tap to resume Walkman</string>
+    <string name="notification_resume_text" translatable="false">Background playback paused by system</string>
+</resources>
